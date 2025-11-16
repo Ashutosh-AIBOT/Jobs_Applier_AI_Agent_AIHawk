@@ -18,6 +18,8 @@ from src.resume_schemas.resume import Resume
 from src.logging import logger
 from src.utils.chrome_utils import init_browser
 from src.utils.constants import (
+import utils.transport
+import utils.session
     PLAIN_TEXT_RESUME_YAML,
     SECRETS_YAML,
     WORK_PREFERENCES_YAML,
